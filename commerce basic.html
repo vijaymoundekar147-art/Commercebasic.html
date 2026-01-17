@@ -1,0 +1,188 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 11 Commerce Quiz</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; }
+        .quiz-container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #2c3e50; }
+        .timer-box { position: sticky; top: 10px; background: #e74c3c; color: white; padding: 10px; border-radius: 8px; text-align: center; font-size: 1.2rem; font-weight: bold; z-index: 100; margin-bottom: 20px; }
+        .question-card { margin-bottom: 25px; padding: 15px; border-bottom: 1px solid #eee; }
+        .question-text { font-size: 1.1rem; font-weight: 600; margin-bottom: 12px; display: block; }
+        .option { display: block; margin-bottom: 8px; cursor: pointer; padding: 8px; border-radius: 5px; transition: 0.3s; }
+        .option:hover { background-color: #f0f0f0; }
+        input[type="radio"] { margin-right: 10px; transform: scale(1.2); }
+        .btn-submit { display: block; width: 100%; padding: 15px; background: #27ae60; color: white; border: none; border-radius: 8px; font-size: 1.2rem; cursor: pointer; margin-top: 20px; }
+        .btn-submit:hover { background: #219150; }
+        #result { margin-top: 20px; padding: 20px; border-radius: 8px; display: none; text-align: center; font-size: 1.3rem; }
+        .correct { color: #27ae60; font-weight: bold; }
+        .wrong { color: #e74c3c; font-weight: bold; }
+        .correct-answer-show { font-size: 0.9rem; color: #2980b9; margin-top: 5px; display: none; }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>Class 11th Commerce Test</h1>
+    <div class="timer-box" id="timer">Time Left: 10:00</div>
+
+    <form id="quizForm">
+        <div class="question-card" id="q1">
+            <span class="question-text">1. Business ka main objective kya hota hai?</span>
+            <label class="option"><input type="radio" name="q1" value="A"> A) Social service</label>
+            <label class="option"><input type="radio" name="q1" value="B"> B) Profit kamana</label>
+            <label class="option"><input type="radio" name="q1" value="C"> C) Government ko tax dena</label>
+            <label class="option"><input type="radio" name="q1" value="D"> D) Employment dena</label>
+            <div class="correct-answer-show" id="ans1">Sahi Jawab: B) Profit kamana</div>
+        </div>
+
+        <div class="question-card" id="q2">
+            <span class="question-text">2. Sole proprietorship ka malik kaun hota hai?</span>
+            <label class="option"><input type="radio" name="q2" value="A"> A) Do vyakti</label>
+            <label class="option"><input type="radio" name="q2" value="B"> B) Group</label>
+            <label class="option"><input type="radio" name="q2" value="C"> C) Ek vyakti</label>
+            <label class="option"><input type="radio" name="q2" value="D"> D) Company</label>
+            <div class="correct-answer-show" id="ans2">Sahi Jawab: C) Ek vyakti</div>
+        </div>
+
+        <div class="question-card" id="q3">
+            <span class="question-text">3. Partnership firm minimum kitne logon se banti hai?</span>
+            <label class="option"><input type="radio" name="q3" value="A"> A) 1</label>
+            <label class="option"><input type="radio" name="q3" value="B"> B) 2</label>
+            <label class="option"><input type="radio" name="q3" value="C"> C) 5</label>
+            <label class="option"><input type="radio" name="q3" value="D"> D) 10</label>
+            <div class="correct-answer-show" id="ans3">Sahi Jawab: B) 2</div>
+        </div>
+
+        <div class="question-card" id="q4">
+            <span class="question-text">4. Company ka malik kaun hota hai?</span>
+            <label class="option"><input type="radio" name="q4" value="A"> A) Director</label>
+            <label class="option"><input type="radio" name="q4" value="B"> B) Manager</label>
+            <label class="option"><input type="radio" name="q4" value="C"> C) Shareholders</label>
+            <label class="option"><input type="radio" name="q4" value="D"> D) Employees</label>
+            <div class="correct-answer-show" id="ans4">Sahi Jawab: C) Shareholders</div>
+        </div>
+
+        <div class="question-card" id="q5">
+            <span class="question-text">5. Goods ka matlab kya hota hai?</span>
+            <label class="option"><input type="radio" name="q5" value="A"> A) Services</label>
+            <label class="option"><input type="radio" name="q5" value="B"> B) Tangible products</label>
+            <label class="option"><input type="radio" name="q5" value="C"> C) Ideas</label>
+            <label class="option"><input type="radio" name="q5" value="D"> D) Labour</label>
+            <div class="correct-answer-show" id="ans5">Sahi Jawab: B) Tangible products</div>
+        </div>
+
+        <div class="question-card" id="q6">
+            <span class="question-text">6. Services ki kaunsi visheshata hoti hai?</span>
+            <label class="option"><input type="radio" name="q6" value="A"> A) Tangible</label>
+            <label class="option"><input type="radio" name="q6" value="B"> B) Storable</label>
+            <label class="option"><input type="radio" name="q6" value="C"> C) Intangible</label>
+            <label class="option"><input type="radio" name="q6" value="D"> D) Durable</label>
+            <div class="correct-answer-show" id="ans6">Sahi Jawab: C) Intangible</div>
+        </div>
+
+        <div class="question-card" id="q7">
+            <span class="question-text">7. Public limited company minimum kitne members se banti hai?</span>
+            <label class="option"><input type="radio" name="q7" value="A"> A) 2</label>
+            <label class="option"><input type="radio" name="q7" value="B"> B) 5</label>
+            <label class="option"><input type="radio" name="q7" value="C"> C) 7</label>
+            <label class="option"><input type="radio" name="q7" value="D"> D) 10</label>
+            <div class="correct-answer-show" id="ans7">Sahi Jawab: C) 7</div>
+        </div>
+
+        <div class="question-card" id="q8">
+            <span class="question-text">8. Profit kya hota hai?</span>
+            <label class="option"><input type="radio" name="q8" value="A"> A) Income</label>
+            <label class="option"><input type="radio" name="q8" value="B"> B) Expenditure</label>
+            <label class="option"><input type="radio" name="q8" value="C"> C) Income – Expenditure</label>
+            <label class="option"><input type="radio" name="q8" value="D"> D) Capital</label>
+            <div class="correct-answer-show" id="ans8">Sahi Jawab: C) Income – Expenditure</div>
+        </div>
+
+        <div class="question-card" id="q9">
+            <span class="question-text">9. Trade ka matlab kya hota hai?</span>
+            <label class="option"><input type="radio" name="q9" value="A"> A) Manufacturing</label>
+            <label class="option"><input type="radio" name="q9" value="B"> B) Buying and selling</label>
+            <label class="option"><input type="radio" name="q9" value="C"> C) Transport</label>
+            <label class="option"><input type="radio" name="q9" value="D"> D) Insurance</label>
+            <div class="correct-answer-show" id="ans9">Sahi Jawab: B) Buying and selling</div>
+        </div>
+
+        <div class="question-card" id="q10">
+            <span class="question-text">10. Capital ka matlab kya hota hai?</span>
+            <label class="option"><input type="radio" name="q10" value="A"> A) Labour</label>
+            <label class="option"><input type="radio" name="q10" value="B"> B) Money invested</label>
+            <label class="option"><input type="radio" name="q10" value="C"> C) Raw material</label>
+            <label class="option"><input type="radio" name="q10" value="D"> D) Profit</label>
+            <div class="correct-answer-show" id="ans10">Sahi Jawab: B) Money invested</div>
+        </div>
+
+        <button type="button" class="btn-submit" onclick="calculateScore()">Submit Test</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script>
+    // Timer Logic
+    let timeInSeconds = 600; // 10 minutes
+    const timerElement = document.getElementById('timer');
+
+    const countdown = setInterval(() => {
+        let minutes = Math.floor(timeInSeconds / 60);
+        let seconds = timeInSeconds % 60;
+        seconds = seconds < 10 ? '0' + seconds : seconds;
+        timerElement.innerHTML = `Time Left: ${minutes}:${seconds}`;
+        
+        if (timeInSeconds <= 0) {
+            clearInterval(countdown);
+            calculateScore(); // Auto submit on timeout
+            alert("Time's up! Your test has been submitted.");
+        }
+        timeInSeconds--;
+    }, 1000);
+
+    function calculateScore() {
+        clearInterval(countdown); // Stop timer on submit
+        const correctAnswers = {
+            q1: "B", q2: "C", q3: "B", q4: "C", q5: "B",
+            q6: "C", q7: "C", q8: "C", q9: "B", q10: "B"
+        };
+
+        let score = 0;
+        let totalQuestions = 10;
+        const form = document.getElementById('quizForm');
+
+        for (let i = 1; i <= totalQuestions; i++) {
+            const questionName = 'q' + i;
+            const selectedOption = form.elements[questionName].value;
+            const questionDiv = document.getElementById('q' + i);
+            const answerDiv = document.getElementById('ans' + i);
+
+            answerDiv.style.display = "block"; // Show correct answers
+
+            if (selectedOption === correctAnswers[questionName]) {
+                score += 1; // +1 for correct
+                questionDiv.classList.add('correct');
+            } else if (selectedOption !== "") {
+                score -= 1; // -1 for wrong
+                questionDiv.classList.add('wrong');
+            }
+        }
+
+        const resultDiv = document.getElementById('result');
+        resultDiv.style.display = "block";
+        resultDiv.style.backgroundColor = score >= 5 ? "#d4edda" : "#f8d7da";
+        resultDiv.innerHTML = `<h3>Test Finished!</h3>
+                               <p>Aapka Total Score: <b>${score}</b> / ${totalQuestions}</p>
+                               <p style="font-size: 0.9rem;">(Note: Sahi par +1, Galat par -1)</p>`;
+        
+        window.scrollTo(0, 0); // Scroll to top to see score
+        document.querySelector('.btn-submit').disabled = true; // Disable submit after use
+    }
+</script>
+
+</body>
+</html>
